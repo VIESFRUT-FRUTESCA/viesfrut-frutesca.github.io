@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.viesfrut_frutesca.twa",
+        "sha256_cert_fingerprints": ["15:1C:F1:AA:73:E3:60:C5:9D:76:CF:3D:77:99:93:4A:0E:F0:4D:CA:5C:63:31:0F:12:59:BF:D7:73:B9:00:8D"]
+      }
+    }]
